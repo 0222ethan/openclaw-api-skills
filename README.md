@@ -145,11 +145,21 @@ https://ethan220.gumroad.com/l/ktdjb
 
 ---
 
+## 👨‍💻 Author
+
+**Ethan** - Developer & AI Enthusiast
+
+- 📧 Email: [02.22.ethan@gmail.com](mailto:02.22.ethan@gmail.com)
+- 🐙 GitHub: [0222ethan](https://github.com/0222ethan)
+- 🐦 X: [@ethan22_ai](https://x.com/ethan22_ai)
+
+---
+
 ## 🤝 Support
 
-- 📧 Email: support@example.com
-- 💬 Discord: [Join our community](#)
-- 📖 Documentation: [Full docs](#)
+- 📧 Email: [02.22.ethan@gmail.com](mailto:02.22.ethan@gmail.com)
+- 💬 X: [@ethan22_ai](https://x.com/ethan22_ai)
+- 🐙 GitHub: [Open an issue](https://github.com/0222ethan/openclaw-api-skills/issues)
 
 ---
 
@@ -172,4 +182,4 @@ Buy now and get:
 
 ---
 
-**Made with ❤️ by Ethan**
+**Made with ❤️ by [Ethan](https://github.com/0222ethan)**
